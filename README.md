@@ -8,6 +8,13 @@ A one-line entry for the make.fun Hot Take bounty about trusting tests written b
 
 > Approving an AI-written pull request because its AI-written tests pass is letting the author grade its own homework.
 
+## Why this line
+
+- It names a concrete habit: approving an AI-written PR because its AI-written tests pass.
+- It is controversial but true: agents write tests that pass their own buggy code, a failure mode reviewers recognize.
+- It is one tight sentence with no hedging.
+- "Grade its own homework" is plain and easy to repeat.
+
 Character count: **116**.
 
 ## Run
